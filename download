@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.log
+client/dist
+server/dist
+ml/data/*.csv
+ml/models/*.pkl
+ml/__pycache__
+ml/.pytest_cache

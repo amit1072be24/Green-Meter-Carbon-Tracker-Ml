@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply font-sans text-zinc-900 bg-zinc-50 dark:bg-black dark:text-zinc-100 transition-colors duration-300; -webkit-font-smoothing: antialiased; }
+  h1,h2,h3,h4 { letter-spacing: -0.025em; }
+}
+@layer components {
+  .card   { @apply bg-white dark:bg-zinc-900 rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 shadow-sm transition-colors; }
+  .btn-primary   { @apply bg-zinc-900 dark:bg-zinc-100 hover:bg-zinc-800 dark:hover:bg-white text-white dark:text-zinc-900 font-medium rounded-lg px-4 py-2 text-sm transition-all active:scale-95 shadow-sm; }
+  .btn-secondary { @apply bg-transparent hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-800 dark:text-zinc-300 font-medium rounded-lg px-4 py-2 text-sm transition-all border border-zinc-200 dark:border-zinc-700; }
+  .btn-ghost     { @apply hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-600 dark:text-zinc-400 font-medium rounded-lg px-4 py-2 text-sm transition-all; }
+  .input  { @apply w-full rounded-lg border border-zinc-200 dark:border-zinc-800 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-zinc-900/10 dark:focus:ring-white/10 focus:border-zinc-300 dark:focus:border-zinc-700 dark:bg-zinc-900 dark:text-white transition-all shadow-sm; }
+}
+::-webkit-scrollbar{width:5px;height:5px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{@apply bg-zinc-300 dark:bg-zinc-700 rounded-full}
+.leaflet-container { @apply rounded-xl; font-family:'Inter',sans-serif !important; }

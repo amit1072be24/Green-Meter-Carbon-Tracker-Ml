@@ -1,0 +1,1 @@
+export { TipsPage } from './AllPages'
